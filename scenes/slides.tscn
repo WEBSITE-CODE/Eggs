@@ -1,0 +1,48 @@
+[gd_scene load_steps=8 format=3 uid="uid://bifd13r3uqdd0"]
+
+[ext_resource type="Texture2D" uid="uid://bytsby0cxcouj" path="res://assets/slides/slide1.png" id="1_hb11q"]
+[ext_resource type="Texture2D" uid="uid://dyo2w1p8w25vr" path="res://assets/slides/slide2.png" id="2_u680u"]
+[ext_resource type="Texture2D" uid="uid://b3me5vj666ub2" path="res://assets/slides/slide3.png" id="3_7psjs"]
+[ext_resource type="Texture2D" uid="uid://cl8thjqufcdg2" path="res://assets/slides/slide4.png" id="4_rwgdu"]
+[ext_resource type="Texture2D" uid="uid://c8rssa6gkqwrk" path="res://assets/slides/slide5.png" id="5_m22hp"]
+[ext_resource type="Texture2D" uid="uid://bbtf8adkxxuqu" path="res://assets/slides/slide6.png" id="6_b30p0"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_66wpb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_hb11q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_u680u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_7psjs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_rwgdu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_m22hp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_b30p0")
+}],
+"loop": true,
+"name": &"Start",
+"speed": 0.3
+}, {
+"frames": [],
+"loop": true,
+"name": &"blank",
+"speed": 5.0
+}]
+
+[node name="Area2D" type="Area2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+z_index = 10
+scale = Vector2(17, 17)
+sprite_frames = SubResource("SpriteFrames_66wpb")
+animation = &"blank"
+autoplay = "Start"
